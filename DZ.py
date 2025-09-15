@@ -26,4 +26,4 @@ slova = {
     9: "Ти самий останій але ліпше за першого ауф"
 }
 
-print(slova.get(numb, "Невідоме число"))
+print(slova.get(numb))
