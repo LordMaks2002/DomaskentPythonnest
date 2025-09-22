@@ -12,7 +12,14 @@ for number in parts:
         total = total + digit
         number = number // 10
 
-numb = total% 9 or 9
+while total > 9:
+    s = 0
+    while total > 0:
+        s += total % 10
+        total //= 10
+    total = s
+
+numb = total
 
 slova = {
     1: "Ти будеш перший на останьому місці але будеш першим",
